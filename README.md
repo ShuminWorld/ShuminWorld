@@ -85,6 +85,8 @@ Technical Writing       [#########......]
 
 [View my contribution calendar and activity on GitHub](https://github.com/ShuminWorld?tab=overview).
 
+The snake is generated from my actual GitHub contribution calendar, including commits GitHub attributes to this account.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShuminWorld/ShuminWorld/output/github-snake-dark.svg" />
